@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "seq": 1,
+  "revision": "2026-12-31-initial",
+  "updated_at": "2026-12-31",
+  "auto_popup": true,
+  "items": [
+    {
+      "id": "notice-welcome-20261231",
+      "category": "notice",
+      "severity": "info",
+      "pinned": true,
+      "auto_popup": true,
+      "published_at": "2026-12-31",
+      "version": "",
+      "badge": "使用须知",
+      "title": "欢迎使用 CreatorHub 本地工作台",
+      "summary": "本软件为本地运行的桌面工作台，账号登录态、采集内容与配置均保存在你的电脑上；首次使用请先阅读安装步骤与账号安全注意事项。",
+      "points": [
+        {
+          "tag": "本地运行",
+          "tone": "info",
+          "title": "数据保存在本机",
+          "body": "CreatorHub 在本机运行，默认仅监听 127.0.0.1:8000，账号登录态、采集与监控结果、任务记录和配置都保存在本地数据目录，不会上传到云端。"
+        },
+        {
+          "tag": "使用指南",
+          "tone": "info",
+          "title": "遇到操作问题先看使用指南",
+          "body": "安装启动、各平台账号登录与功能操作步骤见在线使用指南；常见报错可在指南的「常见问题」中按现象查找。"
+        },
+        {
+          "tag": "版本更新",
+          "tone": "info",
+          "title": "更新说明与安装包",
+          "body": "新版本的安装包与更新说明会在本仓库的 Releases 页面发布，桌面启动中心可检查更新。"
+        }
+      ],
+      "link": {
+        "label": "查看使用指南",
+        "url": "https://zqr0564.github.io/creator-publish/guide/"
+      }
+    }
+  ]
+}
